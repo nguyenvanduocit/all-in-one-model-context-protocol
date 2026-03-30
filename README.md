@@ -25,6 +25,10 @@ For community support, discussions, and updates, please visit our forum at [comm
 - Go 1.23.2 or higher
 - Various API keys and tokens for the services you want to use
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/nguyenvanduocit-all-in-one-model-context-protocol).
+
 ## Installation
 
 ### Installing via Smithery
